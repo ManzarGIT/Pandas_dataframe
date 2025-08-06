@@ -1,0 +1,36 @@
+
+Series Attributes (1D Data)
+--series.values
+Returns the data as a NumPy array.
+Example: s.values for a Series s.
+--series.index
+The axis labels (e.g., RangeIndex, DateTimeIndex).
+Accessed via s.index.
+--series.dtype
+Data type of the Series elements.
+Example: float64, object.
+--series.shape
+Tuple representing dimensionality (e.g., (5,) for 5 elements).
+--series.name
+Name of the Series (useful for labeling).
+DataFrame Attributes (2D Data)
+--df.index
+Row labels (index) of the DataFrame.
+--df.columns
+Column labels.
+Example: df.columns = ['A', 'B'].
+--df.dtypes
+Data types of each column.
+Returns a Series mapping columns to dtypes.
+--df.values
+Underlying data as a 2D NumPy array.
+Caution: Heterogeneous data may be cast to object.
+--df.shape
+Tuple (rows, columns).
+Example: (100, 5) for 100 rows and 5 columns.
+--df.T
+Transposes rows and columns.
+--df.axes
+List containing [row_index, columns].
+--df.info() (Method, but critical)
+Summarizes DataFrame structure (dtypes, non-null counts, memory usage).
